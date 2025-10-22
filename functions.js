@@ -1,3 +1,3 @@
 function saludar(){
-    console.log("Hola Alumnos")
+    console.log("Mensaje escrito en la rama principal")
 }
